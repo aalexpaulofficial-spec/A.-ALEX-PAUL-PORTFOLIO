@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio navigation
+- Keep named portfolio sections on separate TanStack routes and share only the site header and footer at the root, so each section has a direct link and its own metadata.
