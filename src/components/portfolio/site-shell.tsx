@@ -1,5 +1,5 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import { ArrowUpRight, Github, Linkedin } from "lucide-react";
+import { ArrowUpRight, Linkedin } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { contactDetails } from "@/lib/portfolio-content";
@@ -63,11 +63,6 @@ export function SiteFooter() {
           <Button asChild variant="outline" size="icon" aria-label="LinkedIn profile">
             <a href={contactDetails.linkedin} target="_blank" rel="noreferrer" aria-label="Open LinkedIn profile">
               <Linkedin aria-hidden="true" />
-            </a>
-          </Button>
-          <Button asChild variant="outline" size="icon" aria-label="GitHub profile">
-            <a href={contactDetails.github} target="_blank" rel="noreferrer" aria-label="Open GitHub profile">
-              <Github aria-hidden="true" />
             </a>
           </Button>
           <span className="ml-3 text-xs text-muted-foreground">© {new Date().getFullYear()} A. Alex Paul</span>

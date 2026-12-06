@@ -1,100 +1,303 @@
-export const portfolioProjects = [
+export type PortfolioProjectImage = {
+  src: string;
+  position?: string;
+};
+
+export type PortfolioProject = {
+  index: string;
+  title: string;
+  description: string;
+  objectives: string[];
+  approach: string;
+  technologies: readonly string[];
+  timeline: string;
+  status?: string;
+  image?: string;
+  imagePosition?: string;
+  images?: readonly PortfolioProjectImage[];
+  slideshowIntervalMs?: number;
+};
+
+export const portfolioProjects: readonly PortfolioProject[] = [
   {
+    index: "01",
     title: "Physics & Chemistry Laboratory – Optical, Laser & Experimental Physics",
     description:
-      "Explored laser optics, refraction, spectrum analysis, atoms and molecules, and experimental measurement through laboratory activities and data analysis.",
+      "Conducted experiments involving laser optics, refraction, spectrum analysis, atoms and molecules, and Planck's constant. Recorded and analysed experimental data.",
+    objectives: [
+      "Investigate optical phenomena including laser behaviour, refraction, and spectral characteristics.",
+      "Perform experimental determination of Planck's constant and study atomic and molecular properties.",
+      "Record structured laboratory observations and analyse experimental datasets.",
+    ],
+    approach:
+      "Executed controlled laboratory experiments using optical and spectral apparatus, systematically logging measurements and applying data analysis to interpret physical relationships.",
     technologies: ["Laser Optics", "Experimental Physics", "Spectrum Analysis", "Data Analysis"],
+    timeline: "B.Tech Academic Laboratory",
+    image: "/Physics & Chemistry Laboratory.png",
   },
   {
+    index: "02",
     title: "Autonomous Rescue & Delivery Drone",
     description:
-      "Developed a concept for an autonomous drone system designed for rescue operations and delivery applications, focusing on aerial mobility, navigation and emergency response.",
+      "Designed a concept for an autonomous drone system for rescue and delivery applications, focusing on aerial mobility, autonomous navigation and emergency response.",
+    objectives: [
+      "Conceptualize an autonomous aerial platform suited for emergency response and payload delivery.",
+      "Address autonomous navigation and aerial mobility requirements for rescue scenarios.",
+    ],
+    approach:
+      "Formulated a system-level concept integrating autonomous flight navigation principles with aerial robotics architecture tailored for rescue and delivery missions.",
     technologies: ["Drone Technology", "Autonomous Systems", "Aerial Robotics", "Navigation"],
+    timeline: "Engineering Concept",
+    images: [
+      { src: "/WhatsApp Image 2026-12-02 at 4.52.21 PM.jpeg", position: "object-center" },
+      { src: "/WhatsApp Image 2026-12-02 at 4.32.42 PM (1).jpeg", position: "object-center" },
+    ],
   },
   {
+    index: "03",
     title: "Battery Intelligence & Digital Battery Passport",
     description:
-      "Developed a sensor-based battery monitoring system to track voltage, current, temperature and vibration, with a MATLAB dashboard and QR-based Digital Battery Passport using SHA-256.",
+      "Developed a sensor-based battery monitoring prototype integrating voltage, current, temperature and vibration sensing. Implemented a MATLAB dashboard and explored a QR-based Digital Battery Passport using SHA-256.",
+    objectives: [
+      "Monitor key battery operating parameters including voltage, current, temperature, and vibration.",
+      "Visualize live and recorded battery telemetry through a dedicated MATLAB dashboard.",
+      "Explore tamper-evident Digital Battery Passport records via QR codes and SHA-256 hashing.",
+    ],
+    approach:
+      "Built an embedded sensing prototype around the VSDSquadron ULTRA platform and ADS1115 ADC to capture multi-sensor battery data, paired with a MATLAB interface and SHA-256-backed QR passport exploration.",
     technologies: ["VSDSquadron ULTRA", "MATLAB", "ADS1115", "Sensors", "Embedded Systems", "SHA-256"],
+    timeline: "2026 · Prototype",
+    images: [
+      { src: "/WhatsApp Image 2026-12-02 at 3.45.39 PM.jpeg", position: "object-center" },
+      { src: "/IMG-20260311-WA0035.jpg", position: "object-top" },
+    ],
   },
   {
+    index: "04",
     title: "EV Range Predictor – Intelligent Range Estimation",
     description:
-      "Explored predictive approaches to estimate electric vehicle driving range using battery parameters and energy consumption data.",
+      "Developed approaches for estimating electric vehicle driving range using battery parameters and energy consumption data, focusing on predictive modelling.",
+    objectives: [
+      "Estimate electric vehicle driving range from battery parameters and energy consumption patterns.",
+      "Explore predictive modelling techniques for more informed range estimation.",
+    ],
+    approach:
+      "Combined battery analytics and energy modelling workflows in MATLAB and Python to evaluate predictive range estimation approaches.",
     technologies: ["MATLAB", "Python", "Battery Analytics", "Energy Modelling", "Predictive Estimation"],
+    timeline: "Academic & Technical Exploration",
+    images: [
+      { src: "/ev-range-predictor-login.jpg", position: "object-center" },
+      { src: "/WhatsApp Image 2026-12-02 at 3.45.40 PM.jpeg", position: "object-center" },
+    ],
   },
   {
+    index: "05",
     title: "Smart Rural EV Charging Station",
     description:
-      "Designed a conceptual EV charging infrastructure solution for rural areas, focusing on accessibility, energy management and charging system architecture.",
+      "Proposed a conceptual EV charging infrastructure design for rural settings, addressing energy management, accessibility and system architecture.",
+    objectives: [
+      "Design an accessible EV charging infrastructure concept tailored to rural environments.",
+      "Address practical energy management and electrical system architecture considerations.",
+    ],
+    approach:
+      "Structured a conceptual electrical and energy management architecture focused on reliability, accessibility, and rural deployment needs.",
     technologies: ["EV Charging Infrastructure", "Energy Management", "Electrical Systems", "System Design"],
+    timeline: "Conceptual Infrastructure Design",
+    slideshowIntervalMs: 10000,
+    images: [
+      { src: "/image.png", position: "object-center" },
+      { src: "/image (1).png", position: "object-center" },
+    ],
   },
   {
+    index: "06",
     title: "Wireless Power Transfer for EV Charging & Energy Systems",
     description:
-      "Exploring wireless electricity transfer for EV charging stations, batteries and energy systems using electromagnetic coupling.",
+      "Exploring wireless electricity transfer for EV charging stations, EV batteries and energy systems using electromagnetic coupling.",
+    objectives: [
+      "Investigate contactless power transfer mechanisms for EV charging stations and battery systems.",
+      "Explore electromagnetic coupling principles for broader energy system applications.",
+    ],
+    approach:
+      "Studying electromagnetic coupling configurations and energy transfer fundamentals for wireless EV charging and energy systems.",
     technologies: ["Wireless Power Transfer", "Electromagnetic Coupling", "EV Charging", "Energy Systems"],
+    timeline: "Active Exploration",
     status: "Ongoing",
+    image: "/Wireless Power Transfer Coil Experiment.png",
   },
-] as const;
+];
+
+export type CertificateRecord = {
+  index: string;
+  title: string;
+  label: string;
+  category: string;
+  organization?: string;
+  date?: string;
+  meta?: readonly { label: string; value: string }[];
+  image?: string;
+  images?: readonly string[];
+};
+
+export const certificateRecords: readonly CertificateRecord[] = [
+  {
+    index: "01",
+    title: "EV Battery Intelligence Challenge 2026",
+    label: "National Top 5 – India",
+    category: "Competition",
+    organization: "CHRIST (Deemed to be University) · VSD · CDAC",
+    date: "2026",
+    meta: [
+      { label: "Team", value: "FIRE EV" },
+      { label: "Prize", value: "₹15,000" },
+    ],
+    images: [
+      "/Screenshot 2026-04-23 220036.png",
+      "/WhatsApp Image 2026-12-02 at 4.33.27 PM.jpeg",
+    ],
+  },
+  {
+    index: "02",
+    title: "Bharat Budget Quest 2026",
+    label: "National-Level Selection",
+    category: "National Recognition",
+    date: "2026",
+    meta: [{ label: "Recognition", value: "Selected among 12 lakh+ students" }],
+    image: "/Screenshot 2026-12-06 220004.png",
+  },
+];
 
 export const achievementItems = [
   {
-    name: "EV Battery Intelligence Challenge 2026",
-    distinction: "National Top 5",
-    detail: "₹15,000 prize",
     index: "01",
+    name: "EV Battery Intelligence Challenge 2026",
+    highlight: "TOP 5 IN INDIA",
+    headline: "National Top 5 – India",
+    statement:
+      "Recognised among the Top 5 teams nationally in India for innovation in EV Battery Intelligence, competing with teams from across the country.",
+    meta: [
+      { label: "Team", value: "FIRE EV" },
+      { label: "Award", value: "₹15,000 Cash Prize" },
+      { label: "Year", value: "2026" },
+    ],
   },
   {
-    name: "Bharat Budget Quest 2026",
-    distinction: "Selected among 12 lakh+ students",
-    detail: "National-level selection",
     index: "02",
+    name: "Bharat Budget Quest 2026",
+    highlight: "12 LAKH+ STUDENTS",
+    headline: "Selected Among 12 Lakh+ Students Across India",
+    statement:
+      "Earned national-level recognition through selection among over 12 lakh participating students, with an opportunity for virtual interaction involving the Prime Minister of India and the Minister of Youth Affairs & Sports.",
+    meta: [
+      { label: "Recognition", value: "National-level selection" },
+      { label: "Year", value: "2026" },
+    ],
   },
 ] as const;
 
 export const skillGroups = [
   {
     title: "Programming & Tools",
-    items: ["MATLAB", "Python", "Data Analysis", "SHA-256"],
+    items: ["MATLAB", "Python", "Data Analysis", "Supabase", "Microsoft Azure"],
     index: "01",
   },
   {
     title: "Electrical, Electronics & Embedded Systems",
     items: [
-      "VSDSquadron ULTRA",
-      "ADS1115",
-      "Sensors",
       "Embedded Systems",
-      "Electrical Systems",
-      "Experimental Physics",
-      "Laser Optics",
-      "Spectrum Analysis",
+      "Microcontrollers",
+      "RISC-V",
+      "Sensors & Instrumentation",
+      "Circuit Fundamentals",
+      "Battery Monitoring",
+      "Hardware Prototyping",
+      "Internet of Things (IoT)",
+      "Industrial IoT",
     ],
     index: "02",
   },
   {
     title: "EV, Battery & Energy Systems",
     items: [
-      "Battery Analytics",
-      "Energy Modelling",
-      "Predictive Estimation",
-      "EV Charging Infrastructure",
-      "Energy Management",
+      "Battery Management Systems (BMS)",
+      "Digital Battery Passport",
       "Wireless Power Transfer",
-      "Electromagnetic Coupling",
-      "Energy Systems",
+      "EV Charging Infrastructure",
+      "Energy Modelling",
+      "Predictive EV Range Estimation",
     ],
     index: "03",
   },
 ] as const;
 
-export const workshops: readonly { title: string; provider: string; year: string }[] = [];
+export type WorkshopItem = {
+  index: string;
+  title: string;
+  type: string;
+  provider?: string;
+  periodLabel: "Date" | "Duration" | "Status";
+  periodValue: string;
+  focus: string;
+  isOngoing?: boolean;
+  certificateImage?: string;
+};
+
+export const workshops: readonly WorkshopItem[] = [
+  {
+    index: "01",
+    title: "Advanced Drone Technology (Air Taxi) Workshop",
+    type: "Workshop Certificate",
+    provider: "Bharat Space Education Research Centre (associated with IISc)",
+    periodLabel: "Date",
+    periodValue: "20 July 2025",
+    focus: "Drone Technology, Air Mobility and Autonomous Systems.",
+    certificateImage: "/WhatsApp Image 2026-04-23 at 9.51.34 PM.jpeg",
+  },
+  {
+    index: "02",
+    title: "Industrial Applications of Microcontrollers",
+    type: "Certificate of Completion",
+    provider: "L&T EduTech",
+    periodLabel: "Duration",
+    periodValue: "12 June 2025 – 2 October 2025",
+    focus: "Microcontrollers and Industrial Applications.",
+    certificateImage:
+      "/A ALEX PAUL_Industrial Applications of Microcontrollers - A Practice Based Approach_pages-to-jpg-0001.jpg",
+  },
+  {
+    index: "03",
+    title: "Applied Industrial IoT",
+    type: "Certificate of Completion",
+    provider: "L&T EduTech",
+    periodLabel: "Duration",
+    periodValue: "1 November 2025 – 31 March 2026",
+    focus: "Industrial Internet of Things.",
+    certificateImage: "/A ALEX PAUL_Applied Industrial IoT_page-0001.jpg",
+  },
+  {
+    index: "04",
+    title: "Fundamentals of Microsoft Azure",
+    type: "Certificate of Completion",
+    provider: "L&T EduTech",
+    periodLabel: "Duration",
+    periodValue: "4 June 2026 – 31 August 2026",
+    focus: "Cloud Computing and Microsoft Azure Fundamentals.",
+    certificateImage: "/Screenshot 2026-12-06 215618.png",
+  },
+  {
+    index: "05",
+    title: "Artificial Intelligence and Edge Computing",
+    type: "Ongoing Programme",
+    periodLabel: "Status",
+    periodValue: "Ongoing / Testing",
+    focus: "Artificial Intelligence and Edge Computing.",
+    isOngoing: true,
+  },
+];
 
 export const contactDetails = {
   email: "a.alex@btech.christuniversity.in",
   phone: "+91 8123360329",
   location: "Hubballi, Karnataka, India",
   linkedin: "https://www.linkedin.com/in/aalex-paul-",
-  github: "https://github.com/aalexpaulofficial-spec",
 } as const;
