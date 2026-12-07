@@ -286,6 +286,16 @@ export const workshops: readonly WorkshopItem[] = [
   },
   {
     index: "05",
+    title: "MATLAB Onramp",
+    type: "Course Completion Certificate",
+    provider: "MathWorks | Training Services",
+    periodLabel: "Date",
+    periodValue: "10 September 2025",
+    focus: "MATLAB Fundamentals, Data Analysis and Computational Modelling.",
+    certificateImage: "/Screenshot 2026-12-07 225855.png",
+  },
+  {
+    index: "06",
     title: "Artificial Intelligence and Edge Computing",
     type: "Ongoing Programme",
     periodLabel: "Status",

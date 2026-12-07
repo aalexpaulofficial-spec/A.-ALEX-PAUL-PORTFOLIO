@@ -1192,7 +1192,7 @@ export function WorkshopsPage() {
         </div>
       </section>
 
-      {/* 2. CERTIFICATES GRID (01–04) */}
+      {/* 2. CERTIFICATES GRID (01–05) */}
       <div className="mt-10 grid gap-6 md:grid-cols-2">
         {certifiedWorkshops.map((workshop, idx) => {
           const Icon = icons[idx] ?? Zap;
