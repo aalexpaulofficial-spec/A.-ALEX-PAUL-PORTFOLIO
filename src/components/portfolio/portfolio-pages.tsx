@@ -339,11 +339,12 @@ export function AboutPage() {
               </span>
             </h1>
             <div className="mt-6 space-y-4 text-base leading-7 text-foreground/80">
-              <p>
+              <p className="break-words">
                 I am A. Alex Paul, an Electrical and Electronics Engineering student at CHRIST
-                (Deemed to be University), Bengaluru. My interests span embedded systems, battery
-                intelligence, electric vehicle technologies, electrical safety, wireless power
-                transfer and emerging engineering solutions.
+                (Deemed to be University), Bengaluru. My interests span Physics, Chemistry, embedded
+                systems, battery intelligence, electric vehicle technologies, electrical safety,
+                wireless power transfer, optics, photonics, advanced materials and emerging
+                engineering solutions.
               </p>
               <p className="text-muted-foreground">
                 Beyond engineering, I have experience in entrepreneurship, creative production,
