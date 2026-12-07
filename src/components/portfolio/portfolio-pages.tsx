@@ -145,8 +145,9 @@ export function HomePage() {
               </h1>
 
               <p className="mt-8 max-w-xl text-lg font-medium leading-relaxed text-foreground/85 sm:text-xl">
-                B.Tech Electrical &amp; Electronics Engineering at CHRIST University, Kengeri —
-                exploring embedded safety, EV battery intelligence, and energy systems.
+                B.Tech Electrical &amp; Electronics Engineering student at CHRIST University, Kengeri —
+                exploring Physics, Chemistry, embedded systems, EV battery intelligence, and energy
+                systems, with a growing interest in optics, photonics, and advanced materials.
               </p>
 
               <div className="mt-10 flex flex-wrap items-center gap-4">
@@ -160,13 +161,14 @@ export function HomePage() {
                   </Link>
                 </Button>
                 <Button
+                  asChild
                   variant="outline"
                   size="lg"
-                  disabled
-                  title="Your CV file has not been supplied yet"
-                  className="h-12 rounded-full border-border/90 bg-background/65 px-7 text-sm font-semibold backdrop-blur-md"
+                  className="h-12 rounded-full border-border/90 bg-background/65 px-7 text-sm font-semibold backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-electric/40"
                 >
-                  <Download aria-hidden="true" /> Download CV
+                  <a href="/CV_A_ALEX_PAUL.pdf" download="CV_A_ALEX_PAUL.pdf">
+                    <Download aria-hidden="true" /> Download CV
+                  </a>
                 </Button>
                 <Button
                   asChild
@@ -732,7 +734,7 @@ export function ProjectsPage() {
                 <h2 className="font-display text-lg font-semibold leading-snug text-foreground">
                   {project.title}
                 </h2>
-                <p className="mt-3 text-sm leading-6 text-muted-foreground">
+                <p className="mt-3 text-sm leading-6 text-foreground/80">
                   {project.description}
                 </p>
 
@@ -766,13 +768,13 @@ export function ProjectsPage() {
           if (!open) setSelectedProject(null);
         }}
       >
-        <DialogContent className="max-h-[88vh] overflow-y-auto p-0 sm:max-w-2xl">
+        <DialogContent className="flex max-h-[90vh] flex-col gap-0 overflow-hidden p-0 sm:max-w-2xl">
           {selectedProject ? (
-            <>
+            <div className="overflow-y-auto">
               {renderProjectVisual(
                 selectedProject,
                 portfolioProjects.indexOf(selectedProject),
-                "aspect-[16/9] w-full border-b border-border",
+                "h-52 w-full border-b border-border sm:h-64",
               )}
               <div className="p-6 sm:p-7">
                 <DialogHeader>
@@ -789,10 +791,10 @@ export function ProjectsPage() {
                       </span>
                     ) : null}
                   </div>
-                  <DialogTitle className="pt-1 pr-7 font-display text-2xl leading-tight">
+                  <DialogTitle className="pt-1 pr-7 font-display text-2xl leading-tight text-foreground">
                     {selectedProject.title}
                   </DialogTitle>
-                  <DialogDescription className="pt-2 text-sm leading-7 text-muted-foreground">
+                  <DialogDescription className="pt-2 text-sm leading-7 text-foreground/85">
                     {selectedProject.description}
                   </DialogDescription>
                 </DialogHeader>
@@ -802,7 +804,7 @@ export function ProjectsPage() {
                     <h3 className="text-xs font-bold uppercase tracking-[0.08em] text-electric">
                       Project Objectives
                     </h3>
-                    <ul className="mt-2.5 space-y-2 text-sm leading-6 text-muted-foreground">
+                    <ul className="mt-2.5 space-y-2 text-sm leading-6 text-foreground/85">
                       {selectedProject.objectives.map((objective) => (
                         <li key={objective} className="flex items-start gap-2.5">
                           <span
@@ -819,7 +821,7 @@ export function ProjectsPage() {
                     <h3 className="text-xs font-bold uppercase tracking-[0.08em] text-electric">
                       Technical Approach
                     </h3>
-                    <p className="mt-2 text-sm leading-6 text-muted-foreground">
+                    <p className="mt-2 text-sm leading-6 text-foreground/85">
                       {selectedProject.approach}
                     </p>
                   </div>
@@ -841,7 +843,7 @@ export function ProjectsPage() {
                   </div>
                 </div>
               </div>
-            </>
+            </div>
           ) : null}
         </DialogContent>
       </Dialog>
