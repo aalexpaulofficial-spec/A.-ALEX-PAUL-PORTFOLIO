@@ -421,6 +421,19 @@ export function AboutPage() {
                 </div>
               ))}
             </div>
+
+            <div className="mt-5 rounded-lg border border-electric/20 bg-electric/[0.03] px-4 py-3.5 backdrop-blur-sm">
+              <div className="flex items-center gap-2">
+                <Atom className="size-4 shrink-0 text-electric" aria-hidden="true" />
+                <h4 className="font-display text-sm font-semibold tracking-tight text-foreground">
+                  Physics &amp; Experimental Laboratory
+                </h4>
+              </div>
+              <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
+                Hands-on laboratory experience in laser optics, refraction, spectrum analysis,
+                atoms and molecules, and experimental determination of Planck’s constant.
+              </p>
+            </div>
           </div>
         </div>
       </section>
