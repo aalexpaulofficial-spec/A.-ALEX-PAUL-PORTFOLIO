@@ -248,6 +248,33 @@ export function HomePage() {
           ))}
         </div>
       </section>
+
+      {/* 3. ACADEMIC HIGHLIGHTS & PROJECT EXPERIENCE */}
+      <section className="mx-auto max-w-7xl px-5 pb-12 sm:px-8 sm:pb-16">
+        <div className="grid gap-6 border-t border-border/70 pt-8 sm:pt-10 md:grid-cols-2">
+          <div className="portfolio-enter rounded-xl border border-electric/20 bg-electric/[0.03] px-6 py-5 backdrop-blur-sm">
+            <p className="text-[0.68rem] font-bold uppercase tracking-[0.14em] text-electric">
+              Academic Highlights
+            </p>
+            <p className="mt-2.5 font-display text-base font-medium leading-relaxed text-foreground sm:text-lg">
+              Top 10 in Class · Average Semester GPA: 3.39/4.00 (Semesters 1–5)
+            </p>
+          </div>
+
+          <div
+            className="portfolio-enter rounded-xl border border-electric/20 bg-electric/[0.03] px-6 py-5 backdrop-blur-sm"
+            style={{ animationDelay: "80ms" }}
+          >
+            <p className="text-[0.68rem] font-bold uppercase tracking-[0.14em] text-electric">
+              Project Experience
+            </p>
+            <p className="mt-2.5 font-display text-base font-medium leading-relaxed text-foreground sm:text-lg">
+              6 Engineering &amp; Research Projects · Physics &amp; Experimental Optics · EV Battery
+              Intelligence · Embedded Systems · Wireless Power Transfer
+            </p>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
