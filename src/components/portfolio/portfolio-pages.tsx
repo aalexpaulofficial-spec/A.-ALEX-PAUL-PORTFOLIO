@@ -145,9 +145,11 @@ export function HomePage() {
               </h1>
 
               <p className="mt-8 max-w-xl text-lg font-medium leading-relaxed text-foreground/85 sm:text-xl">
-                B.Tech Electrical &amp; Electronics Engineering student at CHRIST University, Kengeri —
-                exploring Physics, Chemistry, embedded systems, EV battery intelligence, and energy
-                systems, with a growing interest in optics, photonics, and advanced materials.
+                B.Tech Electrical &amp; Electronics Engineering student at CHRIST University, Kengeri,
+                with strong interests in Physics and Chemistry. Experienced in Physics laboratory
+                experiments involving laser optics, refraction, spectrum analysis and experimental
+                determination of Planck’s constant, alongside embedded systems, EV battery
+                intelligence, energy systems and photonics.
               </p>
 
               <div className="mt-10 flex flex-wrap items-center gap-4">
