@@ -193,6 +193,31 @@ export const achievementItems = [
       { label: "Year", value: "2026" },
     ],
   },
+  {
+    index: "03",
+    name: "Academic Excellence · B.Tech EEE",
+    highlight: "TOP 10 IN CLASS",
+    headline: "Top 10 in Class · 3.39/4.00 Average GPA",
+    statement:
+      "Maintained consistent academic standing in the Top 10 of the class across Semesters 1–5 at CHRIST University, Kengeri, with a calculated average GPA of 3.39/4.00.",
+    meta: [
+      { label: "Sem 1–5 GPAs", value: "3.56 · 3.20 · 3.39 · 3.26 · 3.52" },
+      { label: "Average GPA", value: "3.39 / 4.00" },
+      { label: "Standing", value: "Top 10 in Class" },
+    ],
+  },
+  {
+    index: "04",
+    name: "Engineering & Research Portfolio",
+    highlight: "6 PROJECTS",
+    headline: "6 Engineering & Research Projects",
+    statement:
+      "Built and explored six multidisciplinary projects spanning EV Battery Intelligence, Embedded Systems, Wireless Power Transfer, and Physics & Experimental Optics.",
+    meta: [
+      { label: "Focus Areas", value: "EV Battery · Embedded · WPT · Optics" },
+      { label: "Scope", value: "6 Engineering & Research Projects" },
+    ],
+  },
 ] as const;
 
 export const skillGroups = [

@@ -979,7 +979,7 @@ function CertificateSlideshow({
 }
 
 export function AchievementsPage() {
-  const icons = [Trophy, Award] as const;
+  const icons = [Trophy, Award, GraduationCap, CircuitBoard] as const;
   const [selectedCertificate, setSelectedCertificate] = useState<
     (typeof certificateRecords)[number] | null
   >(null);
