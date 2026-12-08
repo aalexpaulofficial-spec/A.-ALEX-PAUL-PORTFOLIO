@@ -895,7 +895,7 @@ export function ProjectsPage() {
 }
 
 export function SkillsPage() {
-  const icons = [Code2, Cpu, BatteryCharging] as const;
+  const icons = [Code2, Cpu, BatteryCharging, Atom] as const;
 
   return (
     <main className="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-16">
@@ -904,7 +904,7 @@ export function SkillsPage() {
         title="Tools and systems across my project work."
         description="A focused view of the core tools, embedded platforms, and energy domains represented in my engineering projects."
       />
-      <div className="mt-10 grid gap-5 lg:grid-cols-3">
+      <div className="mt-10 grid gap-5 md:grid-cols-2">
         {skillGroups.map((group, index) => {
           const Icon = icons[index] ?? Code2;
           return (
@@ -919,7 +919,7 @@ export function SkillsPage() {
                   <Icon className="size-5" aria-hidden="true" />
                 </div>
                 <span className="font-display text-xs font-semibold tracking-wider text-muted-foreground">
-                  {group.index} / 03
+                  {group.index} / 04
                 </span>
               </div>
               <h2 className="mt-5 font-display text-lg font-semibold leading-snug text-foreground">

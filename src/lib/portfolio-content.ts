@@ -253,6 +253,23 @@ export const skillGroups = [
     ],
     index: "03",
   },
+  {
+    title: "Physics & Experimental Sciences",
+    items: [
+      "Laser Optics",
+      "Refraction",
+      "Spectrum Analysis",
+      "Experimental Physics",
+      "Atoms & Molecules",
+      "Planck’s Constant",
+      "Optics & Light",
+      "Electromagnetic Theory",
+      "Semiconductor Physics",
+      "Modern Physics",
+      "Chemical Reactions & Spectroscopy",
+    ],
+    index: "04",
+  },
 ] as const;
 
 export type WorkshopItem = {
