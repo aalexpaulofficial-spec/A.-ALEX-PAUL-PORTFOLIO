@@ -212,9 +212,9 @@ export const achievementItems = [
     highlight: "6 PROJECTS",
     headline: "6 Engineering & Research Projects",
     statement:
-      "Built and explored six multidisciplinary projects spanning EV Battery Intelligence, Embedded Systems, Wireless Power Transfer, and Physics & Experimental Optics.",
+      "Built and explored six multidisciplinary projects spanning Physics & Experimental Optics, EV Battery Intelligence, Embedded Systems, and Wireless Power Transfer.",
     meta: [
-      { label: "Focus Areas", value: "EV Battery · Embedded · WPT · Optics" },
+      { label: "Focus Areas", value: "Physics & Experimental Optics · EV Battery · Embedded Systems · WPT" },
       { label: "Scope", value: "6 Engineering & Research Projects" },
     ],
   },
