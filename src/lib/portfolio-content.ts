@@ -33,10 +33,31 @@ export const portfolioProjects: readonly PortfolioProject[] = [
       "Executed controlled laboratory experiments using optical and spectral apparatus, systematically logging measurements and applying data analysis to interpret physical relationships.",
     technologies: ["Laser Optics", "Experimental Physics", "Spectrum Analysis", "Data Analysis"],
     timeline: "B.Tech Academic Laboratory",
-    image: "/Physics & Chemistry Laboratory.png",
+    images: [
+      { src: "/WhatsApp Image 2026-12-12 at 8.58.18 AM.jpeg", position: "object-center" },
+      { src: "/WhatsApp Image 2026-12-12 at 8.58.19 AM.jpeg", position: "object-center" },
+      { src: "/WhatsApp Image 2026-12-12 at 8.58.16 AM.jpeg", position: "object-center" },
+      { src: "/WhatsApp Image 2026-12-12 at 8.58.18 AM (1).jpeg", position: "object-center" },
+    ],
   },
   {
     index: "02",
+    title: "Experimental Determination of Planck's Constant",
+    description:
+      "Conducted controlled laboratory experiments to determine Planck's constant by measuring threshold voltages across wavelengths and analysing energy–frequency relationships.",
+    objectives: [
+      "Measure threshold voltages across multiple optical wavelengths.",
+      "Plot frequency versus threshold energy to experimentally determine Planck's constant.",
+      "Compare measured values against the theoretical constant and evaluate experimental accuracy.",
+    ],
+    approach:
+      "Recorded voltage–current characteristics across monochromatic light sources in the Physics laboratory and applied linear analysis on frequency–energy plots to extract Planck's constant.",
+    technologies: ["Planck's Constant", "Quantum Optics", "Experimental Physics", "Data Analysis"],
+    timeline: "B.Tech Academic Laboratory",
+    image: "/WhatsApp Image 2026-12-12 at 8.58.20 AM.jpeg",
+  },
+  {
+    index: "03",
     title: "Autonomous Rescue & Delivery Drone",
     description:
       "Designed a concept for an autonomous drone system for rescue and delivery applications, focusing on aerial mobility, autonomous navigation and emergency response.",
@@ -54,7 +75,7 @@ export const portfolioProjects: readonly PortfolioProject[] = [
     ],
   },
   {
-    index: "03",
+    index: "04",
     title: "Battery Intelligence & Digital Battery Passport",
     description:
       "Developed a sensor-based battery monitoring prototype integrating voltage, current, temperature and vibration sensing. Implemented a MATLAB dashboard and explored a QR-based Digital Battery Passport using SHA-256.",
@@ -73,7 +94,7 @@ export const portfolioProjects: readonly PortfolioProject[] = [
     ],
   },
   {
-    index: "04",
+    index: "05",
     title: "EV Range Predictor – Intelligent Range Estimation",
     description:
       "Developed approaches for estimating electric vehicle driving range using battery parameters and energy consumption data, focusing on predictive modelling.",
@@ -91,7 +112,7 @@ export const portfolioProjects: readonly PortfolioProject[] = [
     ],
   },
   {
-    index: "05",
+    index: "06",
     title: "Smart Rural EV Charging Station",
     description:
       "Proposed a conceptual EV charging infrastructure design for rural settings, addressing energy management, accessibility and system architecture.",
@@ -110,7 +131,7 @@ export const portfolioProjects: readonly PortfolioProject[] = [
     ],
   },
   {
-    index: "06",
+    index: "07",
     title: "Wireless Power Transfer for EV Charging & Energy Systems",
     description:
       "Exploring wireless electricity transfer for EV charging stations, EV batteries and energy systems using electromagnetic coupling.",

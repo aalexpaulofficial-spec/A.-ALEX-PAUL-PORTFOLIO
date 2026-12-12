@@ -78,8 +78,27 @@ function SectionLabel({ children }: { children: string }) {
   );
 }
 
+const HERO_PORTRAITS = [
+  {
+    src: "/1776977765089.png",
+    alt: "A. Alex Paul standing beside an electric vehicle",
+    objectPosition: "object-[72%_center]",
+  },
+  {
+    src: "/WhatsApp Image 2026-12-12 at 8.58.16 AM.jpeg",
+    alt: "A. Alex Paul portrait",
+    objectPosition: "object-center",
+  },
+  {
+    src: "/WhatsApp Image 2026-12-12 at 8.58.19 AM.jpeg",
+    alt: "A. Alex Paul portrait",
+    objectPosition: "object-center",
+  },
+] as const;
+
 export function HomePage() {
   const [scrollOffset, setScrollOffset] = useState(0);
+  const [activePortraitIndex, setActivePortraitIndex] = useState(0);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -87,6 +106,13 @@ export function HomePage() {
     };
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
+  useEffect(() => {
+    const interval = window.setInterval(() => {
+      setActivePortraitIndex((prev) => (prev + 1) % HERO_PORTRAITS.length);
+    }, 4000);
+    return () => window.clearInterval(interval);
   }, []);
 
   const pillars = [
@@ -198,16 +224,22 @@ export function HomePage() {
               />
               <div className="relative overflow-hidden rounded-[1.75rem] border border-electric/25 bg-card/80 p-1.5 shadow-[0_32px_80px_-28px_oklch(0.32_0.08_255/0.35)] backdrop-blur-sm">
                 <div className="relative aspect-[4/5] overflow-hidden rounded-[1.35rem] bg-card">
-                  <img
-                    src="/1776977765089.png"
-                    alt="A. Alex Paul standing beside an electric vehicle"
-                    className="h-full w-full object-cover object-[72%_center]"
-                  />
+                  {HERO_PORTRAITS.map((portrait, idx) => (
+                    <img
+                      key={portrait.src}
+                      src={portrait.src}
+                      alt={portrait.alt}
+                      aria-hidden={idx !== activePortraitIndex}
+                      className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-[2000ms] ease-in-out ${portrait.objectPosition} ${
+                        idx === activePortraitIndex ? "opacity-100" : "opacity-0"
+                      }`}
+                    />
+                  ))}
                   <div
-                    className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-foreground/65 via-foreground/15 to-transparent"
+                    className="pointer-events-none absolute inset-x-0 bottom-0 z-10 h-32 bg-gradient-to-t from-foreground/65 via-foreground/15 to-transparent"
                     aria-hidden="true"
                   />
-                  <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3 rounded-xl border border-white/20 bg-foreground/30 px-4 py-2.5 text-primary-foreground backdrop-blur-md">
+                  <div className="absolute bottom-4 left-4 right-4 z-10 flex items-center justify-between gap-3 rounded-xl border border-white/20 bg-foreground/30 px-4 py-2.5 text-primary-foreground backdrop-blur-md">
                     <div className="min-w-0">
                       <p className="truncate font-display text-sm font-semibold tracking-tight">
                         A. Alex Paul
@@ -675,7 +707,7 @@ export function ProjectsPage() {
   const [selectedProject, setSelectedProject] = useState<(typeof portfolioProjects)[number] | null>(
     null,
   );
-  const projectIcons = [Atom, Plane, BatteryCharging, Gauge, Zap, Radio] as const;
+  const projectIcons = [Atom, Sparkles, Plane, BatteryCharging, Gauge, Zap, Radio] as const;
 
   const renderProjectVisual = (
     project: (typeof portfolioProjects)[number],
